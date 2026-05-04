@@ -59,4 +59,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
     startAutoPlay();
 });
+const xValues = [2020,2021,2022,2023,2024,2025];
+const yValues = [10,50,100,200,400,500];
 
+const ctx = document.getElementById('myChart');
+
+new Chart(ctx, {
+  type: "line",
+  data: {
+    labels: xValues,
+    datasets: [{
+      fill: false,
+      lineTension: 0,
+      backgroundColor: "rgba(255, 255, 255, 0.88)",
+      borderColor: "rgba(9, 199, 233, 0.88)",
+      data: yValues
+    }]
+  },
+  options: {
+    plugins: {
+      legend: {display:false},
+      title: {
+        color: "rgba(0, 0, 0, 0.88)",
+        display: true,
+        text: "Customer vs. Year",
+        font: {size:16}
+      }
+    }
+  }
+});

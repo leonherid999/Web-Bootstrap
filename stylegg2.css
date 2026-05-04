@@ -59,7 +59,7 @@ height: 60px;
 }
 
 .carousel-track-container {
-    height: 800; /* TINGGI CAROUSEL */
+    height: 800px; /* TINGGI CAROUSEL */
     overflow: hidden; 
     position: relative;
 }
@@ -142,8 +142,6 @@ height: 60px;
 
 /* 3. Services Styling */
 .services-section {
-    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
-                      url("img/service.jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -151,6 +149,7 @@ height: 60px;
     text-align: center;
     color: white;
 }
+
 
 .services-cards-container {
  display: flex;
@@ -213,17 +212,15 @@ margin-top: 10px;
 
 /* 5. Contact Styling */
 .contact-section {
-background-color: #def;
-padding: 40px 5%;
-text-align: center;
- background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
                       url("img/bg (8).jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    padding: 0px 5%;
+    padding: 40px 5%;  
     text-align: center;
     color: white;
+}
 }
 
 .contact-form {
@@ -372,12 +369,37 @@ height: 100px;
     justify-content: center;
     gap: 40px;
     flex-wrap: wrap;
+    align-items: center;
     
 }
 
-.misi-box,
-.stats-box {
+.misi-box{
     width: 300px;
+    height: 200px;
+    padding: 20px;
+    border-radius: 15px;
+    align-items: center;
+
+    /* Transparansi */
+    background: rgba(255, 255, 255, 0.25); /* lebih transparan */
+
+    /* Efek kaca */
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    /* Border halus transparan */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    /* Teks tetap mudah dibaca */
+    color: #fff;
+
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    justify-content: center;
+}
+.stats-box {
+    width: auto;
+    height: auto;
     padding: 20px;
     border-radius: 15px;
 
@@ -435,3 +457,27 @@ height: 100px;
     opacity: 0.33; /* you can adjust transparency */
     filter: brightness(70%); /* optional darkening */
 }
+.services-section {
+    position: relative;
+    padding: 60px 5%;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* Background video */
+.services-bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    opacity: 0.35; /* bisa kamu adjust */
+    filter: brightness(70%);
+}
+
