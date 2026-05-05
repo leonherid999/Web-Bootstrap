@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designify - Katalog Asset</title>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="stylekatalog.css">
+</head>
+<body>
+
+    <!-- NAVBAR (Mirip Index) -->
+    <nav class="navbar scrolled">
+        <div class="container">
+            <div class="nav-brand">
+                <span>Designify</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" class="glass-input" placeholder="Cari Asset Premium...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="header-actions">
+                <i class="fa-solid fa-cart-shopping cart-icon"></i>
+                <button class="btn btn-secondary">Masuk</button>
+                <button class="btn btn-primary">Daftar</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container main-content">
+        <!-- Store Profile Section dengan Glassmorphism -->
+        <section class="store-card glass-panel">
+            <div class="store-info">
+                <div class="store-logo">D</div>
+                <div class="store-details">
+                    <h2>Designify Official <i class="fa-solid fa-circle-check verify-icon"></i></h2>
+                    <p class="location"><i class="fa-solid fa-location-dot"></i> Surakarta, Indonesia</p>
+                    <div class="store-buttons">
+                        <button class="btn btn-primary btn-sm">Follow</button>
+                        <button class="btn btn-secondary btn-sm">Chat Penjual</button>
+                    </div>
+                </div>
+            </div>
+            <div class="store-stats">
+                <div class="stat-item">
+                    <i class="fa-solid fa-star star-active"></i>
+                    <strong>4.9</strong> <span>(11,6 rb ulasan)</span>
+                </div>
+                <div class="stat-item">
+                    <strong>26 rb+</strong> <span>Asset Terjual</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabs -->
+        <nav class="tabs">
+            <a href="index.php">Beranda</a>
+            <a href="#" class="active">Produk</a>
+            <a href="#">Ulasan</a>
+        </nav>
+
+        <div class="content-layout">
+            <!-- Sidebar -->
+            <aside class="sidebar glass-panel">
+                <h3>Etalase Toko</h3>
+                <ul>
+                    <li class="active-category">Semua Produk</li>
+                    <li>Asset Game <span>HOT</span></li>
+                    <li>BGM & SFX</li>
+                    <li>UI Kit</li>
+                    <li>3D Models</li>
+                </ul>
+            </aside>
+
+            <!-- Product Section -->
+            <section class="products-container">
+                <div class="product-header">
+                    <h2 class="gradient-text">Koleksi Asset</h2>
+                    <div class="sort-by">
+                        Urutkan: <strong>Terbaru</strong>
+                    </div>
+                </div>
+                
+                <div class="product-grid" id="productGrid">
+                    <!-- Data dari JS -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="scriptkatalog.js"></script>
+</body>
+</html>
